@@ -10,7 +10,7 @@
 - Time-based app limits let you set different budgets by day and time, including overnight windows. Overlapping windows use the stricter limit.
 - Optional Emergency Access gives you up to five minutes in one app during eligible Easy or Medium blocks. Set a weekly allowance and a wait between uses. Hard blocks stay locked.
 ### Installation
-1. Download [voidblock-v1.0.1.apk](https://github.com/ManuOmulo/voidblock-releases/releases/download/v1.0.1/voidblock-v1.0.1.apk).
+1. Download [VoidBlock v1.0.1.apk](https://github.com/ManuOmulo/voidblock-releases/releases/download/v1.0.1/voidblock.v1.0.1.apk). 
 2. Enable “Install unknown apps” for your browser or file manager.
 3. Open the APK and select Install.
 
